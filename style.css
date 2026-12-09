@@ -1,0 +1,75 @@
+
+/* Basic page styling */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    line-height: 1.6;
+    margin: 0;
+    color: #17212b;
+    background-color: #f5f7fa;
+}
+
+/* Header section */
+header {
+    background-color: #154c79;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+/* Main content */
+main {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+    color: #154c79;
+}
+
+/* Project card */
+.card {
+    background-color: #eaf2f8;
+    padding: 20px;
+    border-left: 5px solid #154c79;
+    border-radius: 8px;
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+    body {
+        font-size: 16px;
+    }
+
+    header {
+        padding: 25px 15px;
+    }
+
+    main {
+        padding: 12px;
+        margin: 15px auto;
+    }
+
+    section {
+        padding: 18px;
+    }
+}
+
+/* Keyboard accessibility */
+:focus-visible {
+    outline: 3px solid #154c79;
+    outline-offset: 3px;
+}
